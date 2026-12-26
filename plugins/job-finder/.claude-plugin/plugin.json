@@ -1,0 +1,9 @@
+{
+  "name": "job-finder",
+  "displayName": "Job Finder",
+  "version": "1.12.0",
+  "description": "A personal job search: finds and scores postings from job boards and company sites, drafts cover letters in your voice, tracks applications, and helps fill in forms. You press Submit.",
+  "author": { "name": "Job Finder" },
+  "license": "MIT",
+  "keywords": ["jobs", "job search", "cover letter", "resume", "applications"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "job-finder-garden",
+  "description": "Job Finder: a personal job search that runs in your own Claude account.",
+  "owner": { "name": "Job Finder" },
+  "plugins": [
+    {
+      "name": "job-finder",
+      "source": "./plugins/job-finder",
+      "description": "Finds and scores jobs, drafts cover letters in your voice and tracks applications."
+    }
+  ]
+}

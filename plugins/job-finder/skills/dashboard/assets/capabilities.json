@@ -1,0 +1,15 @@
+{
+  "db": { "rules": [
+    { "path": "state", "read": "owner", "write": "owner" },
+    { "path": "jobs", "read": "owner", "write": "owner" },
+    { "path": "files", "read": "owner", "write": "owner" },
+    { "path": "letters", "read": "owner", "write": "owner" }
+  ] },
+  "sample": { "webSearch": true },
+  "mcp": { "servers": [
+    { "server": "Indeed", "tools": ["search_jobs", "get_job_details"] },
+    { "server": "ZipRecruiter", "tools": ["search_jobs"] },
+    { "server": "Dice", "tools": ["search_jobs"] }
+  ] },
+  "downloads": true
+}
